@@ -1,0 +1,19 @@
+torch
+torchvision
+torchaudio
+sentence-transformers
+transformers>=5.10.0
+datasets
+ipykernel
+ipywidgets
+accelerate
+pandas
+seaborn
+umap-learn
+hdbscan
+scikit-learn
+soundfile
+librosa
+jiwer
+torchcodec   # audio/video decoding for datasets 5.x + torchaudio (requires system FFmpeg)
+hf_transfer  # faster (parallel) Hugging Face downloads

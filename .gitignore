@@ -1,0 +1,22 @@
+# Secrets
+.env
+.env.*
+*.key
+
+# Python / virtualenv
+.venv/
+__pycache__/
+*.pyc
+
+# Caches & checkpoints
+embeddings_cache/
+checkpoints/
+.ipynb_checkpoints/
+
+# Local model weights / large dirs (not for GitHub)
+finetuned-*/
+my-embedding-gemma/
+
+# OS / editor / agent
+.DS_Store
+.claude/
